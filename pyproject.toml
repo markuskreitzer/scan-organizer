@@ -18,3 +18,6 @@ scan-organizer = "scan_organizer.cli:cli"
 [build-system]
 requires = ["uv_build>=0.10.0,<0.11.0"]
 build-backend = "uv_build"
+
+[tool.uv]
+constraint-dependencies = ["soupsieve>=4.0.0", "filelock>=4.3.0", "transformers>=5.25.0"]
